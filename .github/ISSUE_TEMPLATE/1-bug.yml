@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in the game or on the website doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. This issue will be **public**: please leave out personal details such as your email
+        address or purchase details. For anything private, use the email on the [support page](https://xploders.net/support/).
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - The game on iPhone
+        - The game on iPad
+        - The browser game on xploders.net
+        - Elsewhere on xploders.net
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      description: For the game, the model and its iOS or iPadOS version (Settings, General, About). For the website, the browser and its version.
+      placeholder: iPhone 15, iOS 26.1
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Optional. The version shown on the game's App Store page or in TestFlight.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. A screenshot or screen recording helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Can you make it happen again?
+      description: Optional. The steps, if you know them.

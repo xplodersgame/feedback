@@ -1,0 +1,23 @@
+name: Press request
+description: Coverage, an interview, review codes or assets for Xploders.
+labels: [press]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be **public**. For anything that can't be (an embargo, private details), use the email on the
+        [support page](https://xploders.net/support/) instead.
+  - type: input
+    id: outlet
+    attributes:
+      label: Outlet or channel
+      description: The publication, site or channel, with a link.
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What you need
+      description: A review code, an interview, screenshots or video, or something else.
+    validations:
+      required: true

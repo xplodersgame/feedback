@@ -1,0 +1,24 @@
+name: Feedback or idea
+description: Tell us what you liked, what bothered you, or what you'd love to see.
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be **public**: please leave out personal details.
+  - type: dropdown
+    id: about
+    attributes:
+      label: About
+      options:
+        - The game on iPhone or iPad
+        - The browser game on xploders.net
+        - The website
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback or idea
+    validations:
+      required: true
